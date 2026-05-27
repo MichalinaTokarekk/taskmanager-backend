@@ -1,0 +1,20 @@
+# Compiled files
+*.class
+target/
+
+# IDE files
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Application secrets (ważne! nie pokazuj hasła na GitHub)
+application-secrets.yml
